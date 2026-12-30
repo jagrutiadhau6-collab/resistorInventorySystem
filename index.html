@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Resistor Inventory System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>Resistor Inventory Management System</h1>
+
+
+
+
+    <div class="card">
+
+        <h2>Dashboard</h2>
+
+        <div class="dashboard">
+
+            <div class="dashboard-box">
+                <p>Total Records</p>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="dashboard-box">
+                <p>Available Quantity</p>
+                <h2 id="quantity">0</h2>
+            </div>
+
+            <div class="dashboard-box">
+                <p>Matching Records</p>
+                <h2 id="matching">0</h2>
+            </div>
+
+        </div>
+
+    </div>
+
+
+  
+
+    <div class="card">
+
+        <h2>Search Resistors</h2>
+
+        <div class="search-area">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Enter resistor value">
+
+            <select id="category">
+                <option value="">All Categories</option>
+            </select>
+
+            <select id="package">
+                <option value="">All Packages</option>
+            </select>
+
+            <button onclick="searchResistors()">
+                Search
+            </button>
+
+            <button onclick="resetSearch()">
+                Reset
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="card">
+
+        <h2>Inventory Records</h2>
+
+        <p id="message">
+            Search for a resistor to display its details.
+        </p>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Unique Code</th>
+                        <th>Category</th>
+                        <th>Package</th>
+                        <th>Value</th>
+                        <th>Location</th>
+                        <th>Quantity</th>
+                        <th>Datasheet URL</th>
+                    </tr>
+                </thead>
+
+                <tbody id="records"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+
